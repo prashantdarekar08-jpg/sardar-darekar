@@ -7,7 +7,6 @@
 | पान | फाईल | थेट लिंक |
 |---|---|---|
 | मुख्य वेबसाईट (इतिहास, शाहू दप्तर, खंडेराव सरलष्कर, ग्रंथ व मोडी नोंदी) | `index.html` | https://prashantdarekar08-jpg.github.io/sardar-darekar/ |
-| ऐतिहासिक बखर व दस्तऐवज कोश (इ.स. १६०८–१७९५+) | `bakhar.html` | https://prashantdarekar08-jpg.github.io/sardar-darekar/bakhar.html |
 | इनामदार सरलष्कर दरेकर (मौजे आंबळे) — वंशावळ व पुरावा पोर्टल | `amble-vanshaval.html` | https://prashantdarekar08-jpg.github.io/sardar-darekar/amble-vanshaval.html |
 | अस्सल ऐतिहासिक स्कॅन गॅलरी (`१६` उच्च-रिझोल्यूशन पाने) | `scans.html` | https://prashantdarekar08-jpg.github.io/sardar-darekar/scans.html |
 
