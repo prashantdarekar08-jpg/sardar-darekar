@@ -30,6 +30,150 @@
   .btn-ia { background:#FFF4CC; color:#4A151B; border:1px solid #D4AF37; text-decoration:none; font-size:12px; font-weight:700; padding:7px 12px; border-radius:8px; }
   footer { text-align:center; padding:22px 16px; font-size:12px; color:#6B5B4A; border-top:1px solid #E2D5BE; background:#F5EFE3; }
 </style>
+
+<!-- DAREKAR_ROYAL_ANIMATIONS -->
+<style id="darekarRoyalAnimations">
+  @keyframes dkHeroRise {
+    0%   { opacity: 0; transform: translateY(14px) scale(0.985); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes dkTitleGlow {
+    0%, 100% {
+      text-shadow: 0 2px 0 rgba(111,69,9,0.22), 0 4px 14px rgba(80,7,7,0.18), 0 0 22px rgba(212,175,55,0.22);
+    }
+    50% {
+      text-shadow: 0 2px 0 rgba(111,69,9,0.28), 0 6px 18px rgba(80,7,7,0.28), 0 0 34px rgba(244,216,138,0.48);
+    }
+  }
+  @keyframes dkTitleGlowDark {
+    0%, 100% {
+      text-shadow: 0 2px 0 #6F4509, 0 5px 16px rgba(0,0,0,0.68), 0 0 26px rgba(244,216,138,0.32);
+    }
+    50% {
+      text-shadow: 0 2px 0 #6F4509, 0 5px 18px rgba(0,0,0,0.68), 0 0 40px rgba(255,232,146,0.60);
+    }
+  }
+  @keyframes dkTextShimmer {
+    0%   { background-position: 170% 0; }
+    45%  { background-position: -70% 0; }
+    100% { background-position: -70% 0; }
+  }
+  @keyframes dkAuraPulse {
+    0%, 100% { opacity: 0.72; transform: translate(-50%, -50%) scale(1); }
+    50%      { opacity: 0.96; transform: translate(-50%, -50%) scale(1.07); }
+  }
+  @keyframes dkSuryaRotate {
+    0%   { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+  @keyframes dkKpiPop {
+    0%   { opacity: 0; transform: translateY(16px) scale(0.96); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes dkNavShine {
+    0%, 82%, 100% { box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+    91%           { box-shadow: 0 0 16px rgba(212,175,55,0.55); }
+  }
+
+  /* Surya rotating rays aura inside royal dark hero sections */
+  .dk-surya-aura {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+    background: repeating-conic-gradient(
+      from 0deg,
+      rgba(255,232,148,0.22) 0deg 5.5deg,
+      rgba(255,214,110,0.02) 5.5deg 15deg
+    );
+    -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,0.9) 18%, rgba(0,0,0,0.55) 44%, rgba(0,0,0,0) 72%);
+    mask-image: radial-gradient(circle, rgba(0,0,0,0.9) 18%, rgba(0,0,0,0.55) 44%, rgba(0,0,0,0) 72%);
+    animation: dkSuryaRotate 38s linear infinite;
+  }
+  .dk-surya-core {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(circle, rgba(255,248,214,0.30) 0%, rgba(247,204,92,0.16) 38%, transparent 72%);
+    animation: dkAuraPulse 5s ease-in-out infinite;
+  }
+
+  /* Letter-only liquid-gold flare wipe (zero Devanagari matra clipping!) */
+  .dk-h1-wrap {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+  }
+  .dk-h1-base { display: block; }
+  .dk-h1-shine {
+    position: absolute;
+    inset: -0.26em -0.14em -0.16em -0.14em;
+    padding: 0.26em 0.14em 0.16em 0.14em;
+    pointer-events: none;
+    user-select: none;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none !important;
+    background-image: linear-gradient(
+      112deg,
+      transparent 0%, transparent 38%,
+      rgba(255,246,204,0.68) 45%,
+      #FFFFFF 50%,
+      rgba(255,240,175,0.68) 55%,
+      transparent 62%, transparent 100%
+    );
+    background-size: 280% 100%;
+    background-position: 170% 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: dkTextShimmer 4.4s cubic-bezier(0.4, 0, 0.2, 1) 0.5s infinite;
+  }
+
+  header h1 { animation: dkHeroRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both, dkTitleGlow 4.6s ease-in-out 0.9s infinite; }
+  .hero h1, #intro h2, .khanderao-royal-hero h1 { animation: dkHeroRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) both, dkTitleGlowDark 4.6s ease-in-out 0.9s infinite; }
+  header p, .hero p { animation: dkHeroRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both; }
+
+  /* Subtle gold pulse on active top portal bar pill */
+  #darekarPortalCrossbar a[style*="#D4AF37"] { animation: dkNavShine 4.5s ease-in-out infinite; }
+
+  /* Scroll-triggered reveal */
+  .dk-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.62s cubic-bezier(0.22, 1, 0.36, 1), transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  .dk-reveal.dk-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Smooth card hover lift + photo zoom */
+  .scan-card, #mediaNewsGrid > div, #rathYearWiseGrid > div, #rathJourneyGrid > div, #wadaHeritageGrid > div, #socialWorkGrid > div, #commanders .rounded-2xl, #commanders .rounded-3xl {
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease !important;
+  }
+  .scan-card:hover, #mediaNewsGrid > div:hover, #rathYearWiseGrid > div:hover, #rathJourneyGrid > div:hover, #wadaHeritageGrid > div:hover, #socialWorkGrid > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(74, 21, 27, 0.15) !important;
+  }
+  .scan-thumb-wrap img, #mediaNewsGrid img, #rathYearWiseGrid img, #rathJourneyGrid img, #wadaHeritageGrid img, #socialWorkGrid img {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .scan-card:hover .scan-thumb-wrap img, #mediaNewsGrid > div:hover img, #rathYearWiseGrid > div:hover img {
+    transform: scale(1.03);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dk-surya-aura, .dk-surya-core, .dk-h1-shine, header h1, .hero h1, #intro h2, header p, .hero p, #darekarPortalCrossbar a { animation: none !important; }
+    .dk-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+</style>
+<!-- /DAREKAR_ROYAL_ANIMATIONS -->
 </head>
 <body>
 <!-- DAREKAR_PORTAL_CROSSBAR --><div id="darekarPortalCrossbar" style="background:linear-gradient(90deg,#240507 0%,#3F0A0F 50%,#240507 100%);border-bottom:1.5px solid #D4AF37;padding:6px 10px;font-family:'Noto Sans Devanagari',system-ui,-apple-system,sans-serif;position:relative;z-index:60;"><div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;"><span style="color:#FDE68A;font-size:12px;font-weight:800;letter-spacing:0.2px;white-space:nowrap;">🚩 सरदार दरेकर घराणे अभिलेख</span><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><a href="index.html" style="background:rgba(255,255,255,0.08);color:#FEF3C7;font-weight:700;border:1px solid rgba(212,175,55,0.4);text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🏠 मुख्य वेबसाईट</a><a href="amble-vanshaval.html" style="background:rgba(255,255,255,0.08);color:#FEF3C7;font-weight:700;border:1px solid rgba(212,175,55,0.4);text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🌳 आंबळे वंशावळ</a><a href="scans.html" style="background:#D4AF37;color:#2D0A0E;font-weight:800;border:1px solid #FDE68A;text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🖼️ अस्सल स्कॅन (१६)</a></div></div></div><!-- /DAREKAR_PORTAL_CROSSBAR -->
@@ -286,5 +430,92 @@
       </article></div>
 </main>
 <footer>संकलन व संशोधन: प्रशांत अरविंद दरेकर (पुणे) • सर्व स्कॅन्स मूळ सार्वजनिक Archive.org ग्रंथांवरून पडताळलेले आहेत.</footer>
+
+<!-- DAREKAR_ROYAL_ANIMATIONS_JS -->
+<script id="darekarRoyalAnimationsJS">
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  function attachHeroFlare() {
+    var targets = document.querySelectorAll('header h1, .hero h1');
+    targets.forEach(function (h1) {
+      if (h1.querySelector('.dk-h1-wrap') || h1.children.length > 0) return;
+      var txt = (h1.textContent || '').trim();
+      if (!txt) return;
+      h1.textContent = '';
+      var wrap = document.createElement('span');
+      wrap.className = 'dk-h1-wrap';
+      var base = document.createElement('span');
+      base.className = 'dk-h1-base';
+      base.textContent = txt;
+      var shine = document.createElement('span');
+      shine.className = 'dk-h1-shine';
+      shine.setAttribute('aria-hidden', 'true');
+      shine.textContent = txt;
+      wrap.appendChild(base);
+      wrap.appendChild(shine);
+      h1.appendChild(wrap);
+    });
+  }
+
+  function attachSuryaAura() {
+    var heroes = document.querySelectorAll('#intro, header.hero');
+    heroes.forEach(function (el) {
+      if (el.querySelector('.dk-surya-aura')) return;
+      if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+      el.style.overflow = 'hidden';
+      var aura = document.createElement('div');
+      aura.className = 'dk-surya-aura';
+      aura.setAttribute('aria-hidden', 'true');
+      var core = document.createElement('div');
+      core.className = 'dk-surya-core';
+      core.setAttribute('aria-hidden', 'true');
+      el.insertBefore(core, el.firstChild);
+      el.insertBefore(aura, el.firstChild);
+    });
+  }
+
+  function setupScrollReveal() {
+    var nodes = document.querySelectorAll('main section:not(#intro), #mainHomePageView > section:not(#intro), .scan-card, .kpi');
+    if (!nodes.length) return;
+    if (!('IntersectionObserver' in window)) {
+      nodes.forEach(function (n) { n.classList.add('dk-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('dk-in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+    nodes.forEach(function (n, idx) {
+      n.classList.add('dk-reveal');
+      if (n.classList.contains('scan-card') || n.classList.contains('kpi')) {
+        n.style.transitionDelay = Math.min((idx % 4) * 70, 220) + 'ms';
+      }
+      var r = n.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.92) {
+        requestAnimationFrame(function () { n.classList.add('dk-in'); });
+      } else {
+        io.observe(n);
+      }
+    });
+  }
+
+  function init() {
+    attachHeroFlare();
+    attachSuryaAura();
+    setupScrollReveal();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+<!-- /DAREKAR_ROYAL_ANIMATIONS_JS -->
 </body>
 </html>
