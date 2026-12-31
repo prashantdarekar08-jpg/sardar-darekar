@@ -56,6 +56,8 @@
 </style>
 </head>
 <body id="top" class="text-slate-800 antialiased selection:bg-orange-500 selection:text-white">
+<!-- DAREKAR_PORTAL_CROSSBAR --><div id="darekarPortalCrossbar" style="background:linear-gradient(90deg,#240507 0%,#3F0A0F 50%,#240507 100%);border-bottom:1.5px solid #D4AF37;padding:6px 10px;font-family:'Noto Sans Devanagari',system-ui,-apple-system,sans-serif;position:relative;z-index:60;"><div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;"><span style="color:#FDE68A;font-size:12px;font-weight:800;letter-spacing:0.2px;white-space:nowrap;">🚩 सरदार दरेकर घराणे अभिलेख</span><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><a href="index.html" style="background:#D4AF37;color:#2D0A0E;font-weight:800;border:1px solid #FDE68A;text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🏠 मुख्य वेबसाईट</a><a href="bakhar.html" style="background:rgba(255,255,255,0.08);color:#FEF3C7;font-weight:700;border:1px solid rgba(212,175,55,0.4);text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">📜 ऐतिहासिक बखर</a><a href="amble-vanshaval.html" style="background:rgba(255,255,255,0.08);color:#FEF3C7;font-weight:700;border:1px solid rgba(212,175,55,0.4);text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🌳 आंबळे वंशावळ</a><a href="scans.html" style="background:rgba(255,255,255,0.08);color:#FEF3C7;font-weight:700;border:1px solid rgba(212,175,55,0.4);text-decoration:none;padding:4px 11px;border-radius:999px;font-size:12px;line-height:1.4;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">🖼️ अस्सल स्कॅन (१६)</a></div></div></div><!-- /DAREKAR_PORTAL_CROSSBAR -->
+
 
     <!-- Desktop / Top Navigation (Prestige-First Order) -->
     <nav id="topFullNav" style="background-color: #360808;" class="sticky top-0 z-50 shadow-lg py-2 px-2 transition-all border-b border-amber-400/30">
@@ -64,7 +66,7 @@
             <div id="maroonNavBar" class="hidden md:flex items-center justify-center gap-2 text-xs relative">
                 <button type="button" data-nav-target="top" onclick="window.closeAllNavDropdowns(); return window.scrollToPageTop(event, this)" class="nav-tab px-3 py-1.5 rounded-full bg-gradient-to-b from-[#5c1414] to-[#430c0c] hover:from-amber-400 hover:to-amber-500 text-amber-100 hover:text-amber-950 font-bold border border-amber-400/35 hover:border-amber-300 shadow transition cursor-pointer flex items-center gap-1 whitespace-nowrap"><span>🏠</span> होम</button>
 
-                <button type="button" id="navKhanderaoDesktop" data-nav-target="khanderao" onclick="window.closeAllNavDropdowns(); return window.openKhanderaoSubpage(event, this)" class="nav-tab-khanderao px-3 py-1.5 rounded-full bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-amber-950 font-extrabold border border-yellow-200 shadow-[0_2px_8px_rgba(245,158,11,0.45)] transition cursor-pointer flex items-center gap-1 whitespace-nowrap"><span>⚔️</span> सरलष्कर खंडेराव दरेकर (११९)</button>
+                <button type="button" id="navKhanderaoDesktop" data-nav-target="khanderao" onclick="window.closeAllNavDropdowns(); return window.openKhanderaoSubpage(event, this)" class="nav-tab-khanderao px-3 py-1.5 rounded-full bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-amber-950 font-extrabold border border-yellow-200 shadow-[0_2px_8px_rgba(245,158,11,0.45)] transition cursor-pointer flex items-center gap-1 whitespace-nowrap"><span>⚔️</span> सरलष्कर खंडेराव दरेकर (१२५)</button>
 
                 <button type="button" id="navRathDesktop" data-nav-target="rath-sohala" data-special="true" onclick="window.closeAllNavDropdowns(); return window.openRathSubpage(event, this)" class="nav-tab px-3 py-1.5 rounded-full bg-gradient-to-b from-[#7a1c1c] to-[#521010] hover:from-amber-400 hover:to-amber-500 text-amber-200 hover:text-amber-950 font-extrabold border border-amber-400/60 shadow transition cursor-pointer flex items-center gap-1 whitespace-nowrap"><span>🚩</span> स्वराज्यरथ सोहळा, पुणे</button>
 
@@ -125,7 +127,7 @@
                     <button type="button" data-nav-target="top" onclick="return window.scrollToPageTop(event, this)" class="mobile-nav-tab px-3 py-1.5 rounded-full bg-gradient-to-b from-[#5c1414] to-[#430c0c] text-amber-100 font-bold border border-amber-400/50 shadow flex items-center gap-1 whitespace-nowrap text-[11px] cursor-pointer"><span>🏠</span> होम</button>
                 </div>
                 <div id="mobileHorizontalScroller" style="-webkit-overflow-scrolling: touch; touch-action: pan-x;" class="relative z-10 flex-1 min-w-0 flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 pl-1 pr-6 text-[11px] scroll-smooth">
-                    <button type="button" id="navKhanderaoMobile" data-nav-target="khanderao" onclick="return window.openKhanderaoSubpage(event, this)" class="nav-tab-khanderao px-2.5 py-1.5 rounded-full bg-gradient-to-r from-amber-500 to-yellow-400 text-amber-950 font-extrabold border border-yellow-200 shadow-sm cursor-pointer whitespace-nowrap shrink-0">⚔️ खंडेराव दरेकर (११९)</button>
+                    <button type="button" id="navKhanderaoMobile" data-nav-target="khanderao" onclick="return window.openKhanderaoSubpage(event, this)" class="nav-tab-khanderao px-2.5 py-1.5 rounded-full bg-gradient-to-r from-amber-500 to-yellow-400 text-amber-950 font-extrabold border border-yellow-200 shadow-sm cursor-pointer whitespace-nowrap shrink-0">⚔️ खंडेराव दरेकर (१२५)</button>
                     <button type="button" data-nav-target="commanders" onclick="return window.switchToMainSection(event, this, 'commanders')" class="mobile-nav-tab px-2.5 py-1.5 rounded-full bg-gradient-to-b from-[#5c1414] to-[#430c0c] text-amber-100 font-bold border border-amber-400/35 whitespace-nowrap shrink-0 cursor-pointer">प्रमुख शिलेदार</button>
                     <button type="button" data-nav-target="saranjam" onclick="return window.switchToMainSection(event, this, 'saranjam')" class="mobile-nav-tab px-2.5 py-1.5 rounded-full bg-gradient-to-b from-[#5c1414] to-[#430c0c] text-amber-100 font-bold border border-amber-400/35 whitespace-nowrap shrink-0 cursor-pointer">सरंजाम</button>
                     <button type="button" data-nav-target="shahu-sardars" data-special="true" onclick="return window.switchToMainSection(event, this, 'shahu-sardars')" class="mobile-nav-tab px-2.5 py-1.5 rounded-full bg-gradient-to-b from-[#7a1c1c] to-[#521010] text-amber-200 font-extrabold border border-amber-400/60 whitespace-nowrap shrink-0 cursor-pointer">छ. शाहू पूर्वज (३०)</button>
@@ -1211,7 +1213,7 @@
                     <div class="flex flex-wrap gap-1.5">
                         <button type="button" id="gScopeAll" onclick="setGranthaScope('all')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-saffron-700 text-white cursor-pointer">सर्व नोंदी (३३३)</button>
                         <button type="button" id="gScopeOther" onclick="setGranthaScope('other')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 cursor-pointer">इतर दरेकर पूर्वज (२०२)</button>
-                        <button type="button" id="gScopeKhanderao" onclick="setGranthaScope('khanderao')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 cursor-pointer">फक्त खंडेराव दरेकर (११९)</button>
+                        <button type="button" id="gScopeKhanderao" onclick="setGranthaScope('khanderao')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 cursor-pointer">फक्त खंडेराव दरेकर (१२५)</button>
                     </div>
                     <span id="granthaRecordCount" class="text-xs font-bold text-saffron-800 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">सापडलेल्या नोंदी: 333</span>
                 </div>
@@ -1925,7 +1927,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-wrap justify-center gap-3 mb-6">
                     <button type="button" id="kTabRecords" onclick="switchKhanderaoTab('records')" style="background-color:#D95D1E; color:#FFFDF9; border: 1.5px solid #C59B27;" class="px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm shadow-md transition cursor-pointer">
-                        📜 संपूर्ण ११९ ऐतिहासिक नोंदी (८३ Archive.org दुवे)
+                        📜 संपूर्ण १२५ ऐतिहासिक नोंदी (८९ Archive.org दुवे)
                     </button>
                     <button type="button" id="kTabBooks" onclick="switchKhanderaoTab('books')" style="background-color:#FFFDF9; color:#2B2118; border: 1.5px solid #E2D5BE;" class="px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm hover:brightness-95 transition cursor-pointer">
                         📚 पुस्तकनिहाय सारांश — ५८ ग्रंथ व बखरी (४५ दुवे)
@@ -1954,7 +1956,7 @@
                     </div>
 
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span id="kRecordCount" style="background-color:#FAF6EE; border-color:#E2D5BE; color:#4A151B;" class="text-xs font-bold px-3 py-1 rounded-full border">सापडलेल्या नोंदी: 119 / ११९</span>
+                        <span id="kRecordCount" style="background-color:#FAF6EE; border-color:#E2D5BE; color:#4A151B;" class="text-xs font-bold px-3 py-1 rounded-full border">सापडलेल्या नोंदी: 125 / १२५</span>
                         <span style="color:#6b5b4b;" class="text-xs">कोणत्याही नोंदीचा 'मूळ उतारा वाचा' वर क्लिक करून सविस्तर तपशील पहा</span>
                     </div>
 
@@ -3253,7 +3255,7 @@
             const start = (kPage - 1) * K_PER_PAGE;
             const slice = kFiltered.slice(start, start + K_PER_PAGE);
 
-            document.getElementById('kRecordCount').textContent = 'सापडलेल्या नोंदी: ' + total + ' / 119';
+            document.getElementById('kRecordCount').textContent = 'सापडलेल्या नोंदी: ' + total + ' / 125';
             document.getElementById('kPageInfo').textContent = 'पान ' + kPage + ' / ' + totalPages + ' (एकूण ' + total + ' नोंदी)';
             document.getElementById('kPrevBtn').disabled = kPage <= 1;
             document.getElementById('kNextBtn').disabled = kPage >= totalPages;
